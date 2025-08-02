@@ -1,6 +1,8 @@
 # Fluid Height
 
-Automatic smooth transition the height of content. Just wrap your content  with `FluidHeight` - that's it
+Automatically transition the height of your UI when its content changes.
+
+Just wrap your content  with `FluidHeight` - that's it
 
 ```jsx
 import { FluidHeight } from 'fluid-height';
